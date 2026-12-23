@@ -1,0 +1,7 @@
+flask
+pyrogram
+tgcrypto
+telethon
+py-tgcalls
+pyTelegramBotAPI
+
