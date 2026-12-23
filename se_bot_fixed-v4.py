@@ -246,28 +246,17 @@ def build_panel_text(user):
     active_vc = get_setting("active_vc", "0")
     uptime = get_uptime_str()
     return (
-        f"🙏 <b>𝐍𝐀𝐌𝐀𝐒𝐓𝐄 {name}!</b>
-"
-        f"🫡 <b>𝐇𝐀𝐀𝐍 𝐉𝐈 𝐒𝐈𝐑, 𝐌𝐀𝐈𝐍 𝐒𝐓𝐀𝐑𝐓 𝐇𝐎 𝐂𝐇𝐔𝐊𝐀 𝐇𝐔𝐍!</b>
-
-"
-        f"🔥 <b>𝐒𝐔𝐋𝐓𝐀𝐍 𝐗 𝐒𝐇𝐈𝐕𝐀𝐌 𝐌𝟐𝐌 𝐏𝐀𝐍𝐄𝐋</b> 🔥
-"
-        f"━━━━━━━━━━━━━━━━━━━━
-"
-        f"💀 <b>𝐓𝐎𝐓𝐀𝐋 𝐀𝐂𝐂𝐎𝐔𝐍𝐓𝐒 :</b> <code>{total_acc}</code>
-"
-        f"⚡ <b>𝐓𝐎𝐃𝐀𝐘 𝐉𝐎𝐈𝐍𝐒/𝐕𝐎𝐓𝐄𝐒 :</b> <code>{today_joins}</code>
-"
-        f"🎙️ <b>𝐕𝐎𝐈𝐂𝐄 𝐂𝐇𝐀𝐓𝐒 :</b> <code>{active_vc}</code>
-"
-        f"⏱️ <b>𝐔𝐏𝐓𝐈𝐌𝐄 :</b> <code>{uptime}</code>
-"
-        f"🔴 <b>𝐒𝐘𝐒𝐓𝐄𝐌 𝐒𝐓𝐀𝐓𝐔𝐒 :</b> <b>𝐎𝐍𝐋𝐈𝐍𝐄 (𝐃𝐀𝐑𝐊 𝐌𝐎𝐃𝐄)</b>
-"
-        f"🛡️ <b>𝐀𝐃𝐌𝐈𝐍 𝐒𝐇𝐈𝐄𝐋𝐃 :</b> <b>𝐀𝐂𝐓𝐈𝐕𝐄</b> 🔒
-"
-        f"━━━━━━━━━━━━━━━━━━━━"
+        f"✦ 🙏 <b>𝗡𝗔𝗠𝗔𝗦𝗧𝗘 {name}!</b> ✦\n"
+        f"😌 <i>𝗛𝗔𝗔𝗡 𝗝𝗜 𝗦𝗜𝗥, 𝗠𝗔𝗜𝗡 𝗦𝗧𝗔𝗥𝗧 𝗛𝗢 𝗖𝗛𝗨𝗞𝗔 𝗛𝗨𝗡!</i>\n\n"
+        f"🔥 <b>𝗦𝗨𝗟𝗧𝗔𝗡 𝗫 𝗦𝗛𝗜𝗩𝗔𝗠 𝗠𝟮𝗠 𝗣𝗔𝗡𝗘𝗟</b> 🔥\n"
+        f"▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬\n"
+        f"💀 <b>𝗧𝗢𝗧𝗔𝗟 𝗔𝗖𝗖𝗢𝗨𝗡𝗧𝗦 :</b> <code>{total_acc}</code>\n"
+        f"⚡ <b>𝗧𝗢𝗗𝗔𝗬 𝗝𝗢𝗜𝗡𝗦/𝗩𝗢𝗧𝗘𝗦 :</b> <code>{today_joins}</code>\n"
+        f"🎙️ <b>𝗩𝗢𝗜𝗖𝗘 𝗖𝗛𝗔𝗧𝗦 :</b> <code>{active_vc}</code>\n"
+        f"⏱️ <b>𝗨𝗣𝗧𝗜𝗠𝗘 :</b> <code>{uptime}</code>\n"
+        f"🔴 <b>𝗦𝗬𝗦𝗧𝗘𝗠 𝗦𝗧𝗔𝗧𝗨𝗦 :</b> <b>𝗢𝗡𝗟𝗜𝗡𝗘 (𝗗𝗔𝗥𝗞 𝗠𝗢𝗗𝗘)</b>\n"
+        f"🛡️ <b>𝗔𝗗𝗠𝗜𝗡 𝗦𝗛𝗜𝗘𝗟𝗗 :</b> <b>𝗔𝗖𝗧𝗜𝗩𝗘</b> 🔒\n"
+        f"▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬▬"
     )
 
 # ==========================================================
@@ -387,15 +376,16 @@ def cmd_start(message):
         status_txt = "APPROVED ✅" if access_ok else "NOT APPROVED ❌"
         notify_owners(
             f"🔔 <b>𝐔𝐒𝐄𝐑 𝐒𝐓𝐀𝐑𝐓𝐄𝐃 𝐁𝐎𝐓!</b>
-"
+
             f"👤 <b>𝐍𝐀𝐌𝐄 :</b> {name}
-"
+
             f"🆔 <b>𝐔𝐒𝐄𝐑 𝐈𝐃 :</b> <code>{uid}</code>
-"
+
             f"🔗 <b>𝐔𝐒𝐄𝐑𝐍𝐀𝐌𝐄 :</b> {uname}
-"
+
             f"🛡️ <b>𝐀𝐂𝐂𝐄𝐒𝐒 :</b> <b>{status_txt}</b>
-"
+
+        
             f"🔢 <b>𝐓𝐎𝐓𝐀𝐋 𝐒𝐓𝐀𝐑𝐓𝐒 :</b> <code>{starts}</code>"
         )
 
@@ -405,19 +395,19 @@ def cmd_start(message):
         bot.send_message(
             message.chat.id,
             f"🔥 <b>𝐒𝐔𝐋𝐓𝐀𝐍 𝐗 𝐒𝐇𝐈𝐕𝐀𝐌 𝐌𝟐𝐌 𝐁𝐎𝐓</b> 🔥
-"
-            f"━━━━━━━━━━━━━━━━━━━━
-"
-            f"👑 <b>𝐎𝐖𝐍𝐄𝐑 𝟏:</b> {o1}
-"
-            f"👑 <b>𝐎𝐖𝐍𝐄𝐑 𝟐:</b> {o2}
-"
+
             f"━━━━━━━━━━━━━━━━━━━━
 
-"
+            f"👑 <b>𝐎𝐖𝐍𝐄𝐑 𝟏:</b> {o1}
+
+            f"👑 <b>𝐎𝐖𝐍𝐄𝐑 𝟐:</b> {o2}
+
+            f"━━━━━━━━━━━━━━━━━━━━
+
+
             f"⛔ <b>आपके पास 𝐀𝐂𝐂𝐄𝐒𝐒 नहीं है!</b>
 
-"
+
             f"<b>𝐀𝐂𝐂𝐄𝐒𝐒 लेने के लिए नीचे दिए गए प्लान चुनें (𝟑 घंटे का ट्रस्ट प्लान भी उपलब्ध है) या सीधे 𝐎𝐖𝐍𝐄𝐑 से संपर्क करें:</b>",
             reply_markup=no_access_markup()
         )
@@ -447,19 +437,19 @@ def save_new_account(uid, user, phone, session_name, chat_id):
     bot.send_message(
         chat_id,
         f"✅ <b>𝐀𝐂𝐂𝐎𝐔𝐍𝐓 𝐀𝐃𝐃𝐄𝐃!</b>
-"
+
         f"📱 <b>𝐍𝐔𝐌𝐁𝐄𝐑 :</b> <code>{phone}</code>
-"
+
         f"💀 <b>𝐓𝐎𝐓𝐀𝐋 𝐀𝐂𝐂𝐎𝐔𝐍𝐓𝐒 :</b> <code>{total}</code>"
     )
     # Owner को Live Alert
     notify_owners(
         f"➕ <b>𝐍𝐄𝐖 𝐀𝐂𝐂𝐎𝐔𝐍𝐓 𝐀𝐃𝐃𝐄𝐃!</b>
-"
+
         f"👤 <b>𝐔𝐒𝐄𝐑 :</b> <code>{uid}</code> ({name.strip()})
-"
+
         f"📱 <b>𝐍𝐔𝐌𝐁𝐄𝐑 :</b> <code>{phone}</code>
-"
+
         f"💀 <b>𝐓𝐎𝐓𝐀𝐋 𝐀𝐂𝐂𝐎𝐔𝐍𝐓𝐒 :</b> <code>{total}</code>"
     )
 
@@ -477,10 +467,10 @@ def cb_acc_list(call):
         return
     txt = f"📋 <b>𝐀𝐂𝐂𝐎𝐔𝐍𝐓𝐒 𝐋𝐈𝐒𝐓 ({len(rows)})</b>
 ━━━━━━━━━━━━━━━━━━━━
-"
+
     for i, r in enumerate(rows[:30], 1):
         txt += f"<b>{i}.</b> <code>{r[1]}</code> — <i>Added by {r[3]}</i>
-"
+
     bot.send_message(call.message.chat.id, txt)
     bot.answer_callback_query(call.id)
 
@@ -500,14 +490,14 @@ def cb_buy_plan(call):
 
     caption = (
         f"💳 <b>{plan['label']}</b>
-"
+
         f"<b>𝐀𝐦𝐨𝐮𝐧𝐭:</b> <b>₹{plan['price']}</b>
 
-"
+
         "<b>𝟏️⃣ ऊपर दिए गए 𝐐𝐑 पर पेमेंट करें।</b>
-"
+
         "<b>𝟐️⃣ पेमेंट होने के बाद 𝐏𝐚𝐲𝐦𝐞𝐧𝐭 𝐒𝐜𝐫𝐞𝐞𝐧𝐬𝐡𝐨𝐭 (𝐏𝐡𝐨𝐭𝐨) भेजें और 𝐜𝐚𝐩𝐭𝐢𝐨𝐧 में 𝐔𝐓𝐑 𝐍𝐮𝐦𝐛𝐞𝐫 लिखें।</b>
-"
+
         "<b>𝟑️⃣ 𝐎𝐰𝐧𝐞𝐫 𝐂𝐨𝐧𝐟𝐢𝐫𝐦 करते ही आपको तुरंत 𝐀𝐜𝐜𝐞𝐬𝐬 मिल जाएगा!</b>"
     )
     if qr_file_id:
