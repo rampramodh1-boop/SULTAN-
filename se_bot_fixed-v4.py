@@ -42,7 +42,7 @@ from telethon.errors import (
 # ==========================================================
 #   𝐒𝐇𝐈𝐕𝐀𝐌 𝐗 𝐒𝐔𝐋𝐓𝐀𝐍 𝐌𝟐𝐌 𝐁𝐎𝐓  —  𝐂𝐎𝐍𝐅𝐈𝐆 (यहाँ अपनी ID डालें)
 # ==========================================================
-BOT_TOKEN = "9255980479:AAGEbN6tTM-WALKanxl4Xpvh4MZ8VrP3vBw"
+BOT_TOKEN = "9255980479:AAGNLGqdJexa3neGNgN_7lecWMfqIActdOk"
 
 # दोनों Owners के Usernames (हटाए नहीं गए हैं)
 OWNER_1_USERNAME = "@VVIPSHIVAM0099"
