@@ -446,7 +446,7 @@ async def join_vc_with_engine(tc: TelegramClient, phone: str, entity, call_obj, 
                 call_client = PyTgCalls(tc)
                 await call_client.start()
                 VC_CALL_CLIENTS[phone] = call_client
-            if MediaStream is not None:
+            if "audio.mp3" is not None:
                 await call_client.play(chat_id, MediaStream("https://example.com", audio_parameters=AudioQuality.LOW))
                 return "pytgcalls"
         except Exception:
