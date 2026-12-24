@@ -43,13 +43,11 @@ from telethon.errors import (
 
 # ================= [ CONFIG ] =================
 API_ID = 32947209
-API_HASH = "e2015a5e5bbdaa2845df967791da2d45"
+API_HASH = "e2015a5e5bbdaa2845df96779a2d45"
 BOT_TOKEN = "9220083913:AAEZ7IWMA_-0RTEUtlgsNhFS-_UcI7-Hk7g"
 OWNER_ID = [8959877587, 8923985884]
-OWNER_CONTACT = "@VVIPSHIVAM0099"
-DB_FILE = "sultan_shivam_database.json"
-START_TIME = time.time()
-
+OWNER_CONTACT = "@VVIPSHIVAM0099"ILE = "sultan_shivam_database.json"
+START_TIME = time.t
 PLANS = {
     "3h": {"label": "⚡ 3HRS — ₹39", "price": 39, "duration_sec": 3 * 3600, "duration_text": "3 Hours"},
     "1d": {"label": "🔥 1 DAY — ₹99", "price": 99, "duration_sec": 1 * 86400, "duration_text": "1 Day"},
@@ -60,7 +58,7 @@ PLANS = {
 # ================= [ 24/7 KEEP ALIVE ] =================
 app_web = Flask(__name__)
 
-@app_web.route("/")
+@app_web.r
 def home():
     return "SULTAN X SHIVAM M2M BOT ONLINE 24/7!"
 
